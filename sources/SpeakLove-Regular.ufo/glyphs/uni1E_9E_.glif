@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E9E" format="2">
+  <advance width="802"/>
+  <unicode hex="1E9E"/>
+  <outline>
+    <component base="germandbls" xScale="0.962822936357908" yScale="0.962822936357908"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.6,0,1</string>
+    </dict>
+  </lib>
+</glyph>

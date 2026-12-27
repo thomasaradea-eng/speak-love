@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash" format="2">
+  <advance width="621"/>
+  <unicode hex="0141"/>
+  <outline>
+    <component base="L"/>
+    <component base="hyphen" xScale="0.9262247306328693" xyScale="0.5347560975609755" yxScale="-0.48128048780487803" yScale="0.8336022575695824" xOffset="236.2515237515818" yOffset="-96.61737290152257"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.6,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="1009"/>
+  <unicode hex="0127"/>
+  <outline>
+    <component base="h"/>
+    <component base="hyphen" xScale="1.3304878048780489" xOffset="339.36524390243903" yOffset="779.9200000000001"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.6,0,1</string>
+    </dict>
+  </lib>
+</glyph>

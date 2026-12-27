@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="1032"/>
+  <unicode hex="0111"/>
+  <outline>
+    <component base="d"/>
+    <component base="hyphen" xScale="1.1005543237250555" yScale="0.99049889135255" xOffset="344.8139135254989" yOffset="652.8872616407983"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.6,0,1</string>
+    </dict>
+  </lib>
+</glyph>

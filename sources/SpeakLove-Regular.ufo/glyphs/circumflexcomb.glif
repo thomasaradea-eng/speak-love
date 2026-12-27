@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="2">
+  <unicode hex="0302"/>
+  <anchor x="0" y="1754" name="top"/>
+  <anchor x="0" y="1318" name="_top"/>
+  <anchor x="0" y="1754" name="top"/>
+  <outline>
+    <component base="circumflex" xOffset="-180.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.6,0,1</string>
+    </dict>
+  </lib>
+</glyph>

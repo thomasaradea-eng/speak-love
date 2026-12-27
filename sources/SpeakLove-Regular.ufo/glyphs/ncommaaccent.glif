@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncommaaccent" format="2">
+  <advance width="849"/>
+  <unicode hex="0146"/>
+  <outline>
+    <component base="n"/>
+    <component base="commaaccent" xOffset="471.7" yOffset="-111.32"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,0.6,0,1</string>
+    </dict>
+  </lib>
+</glyph>

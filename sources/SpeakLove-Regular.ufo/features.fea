@@ -1,0 +1,279 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+
+
+lookup SingleSubstitution1 {
+    lookupflag 0;
+    ;
+    sub A by A.salt;
+    sub B by B.salt;
+    sub C by C.salt;
+    sub D by D.salt;
+    sub E by E.salt;
+    sub F by F.salt;
+    sub G by G.salt;
+    sub H by H.salt;
+    sub I by I.salt;
+    sub J by J.salt;
+    sub K by K.salt;
+    sub L by L.salt;
+    sub M by M.salt;
+    sub N by N.salt;
+    sub O by O.salt;
+    sub P by P.salt;
+    sub Q by Q.salt;
+    sub R by R.salt;
+    sub S by S.salt;
+    sub T by T.salt;
+    sub U by U.salt;
+    sub V by V.salt;
+    sub W by W.salt;
+    sub X by X.salt;
+    sub Y by Y.salt;
+    sub Z by Z.salt;
+    sub a by a.salt;
+    sub b by b.salt;
+    sub c by c.salt;
+    sub d by d.salt;
+    sub e by e.salt;
+    sub f by f.salt;
+    sub g by g.salt;
+    sub h by h.salt;
+    sub i by i.salt;
+    sub j by j.salt;
+    sub k by k.salt;
+    sub l by l.salt;
+    sub m by m.salt;
+    sub n by n.salt;
+    sub o by o.salt;
+    sub p by p.salt;
+    sub q by q.salt;
+    sub r by r.salt;
+    sub s by s.salt;
+    sub t by t.salt;
+    sub u by u.salt;
+    sub v by v.salt;
+    sub w by w.salt;
+    sub x by x.salt;
+    sub y by y.salt;
+    sub z by z.salt;
+} SingleSubstitution1;
+
+lookup SingleSubstitution2 {
+    lookupflag 0;
+    ;
+    # Original source: 1 
+    sub a by a.titl;
+    sub b by b.titl;
+    sub c by c.titl;
+    sub d by d.titl;
+    sub e by e.titl;
+    sub f by f.titl;
+    sub g by g.titl;
+    sub h by h.titl;
+    sub i by i.titl;
+    sub j by j.titl;
+    sub k by k.titl;
+    sub l by l.titl;
+    sub m by m.titl;
+    sub n by n.titl;
+    sub o by o.titl;
+    sub p by p.titl;
+    sub q by q.titl;
+    sub r by r.titl;
+    sub s by s.titl;
+    sub t by t.titl;
+    sub u by u.titl;
+    sub v by v.titl;
+    sub w by w.titl;
+    sub x by x.titl;
+    sub y by y.titl;
+    sub z by z.titl;
+} SingleSubstitution2;
+
+lookup SingleSubstitution3 {
+    lookupflag 0;
+    ;
+    # Original source: 2 
+    sub a by a.swsh;
+    sub b by b.swsh;
+    sub c by c.swsh;
+    sub d by d.swsh;
+    sub e by e.swsh;
+    sub f by f.swsh;
+    sub g by g.swsh;
+    sub h by h.swsh;
+    sub i by i.swsh;
+    sub j by j.swsh;
+    sub k by k.swsh;
+    sub l by l.swsh;
+    sub m by m.swsh;
+    sub n by n.swsh;
+    sub o by o.swsh;
+    sub p by p.swsh;
+    sub q by q.swsh;
+    sub r by r.swsh;
+    sub s by s.swsh;
+    sub t by t.swsh;
+    sub u by u.swsh;
+    sub v by v.swsh;
+    sub w by w.swsh;
+    sub x by x.swsh;
+    sub y by y.swsh;
+    sub z by z.swsh;
+} SingleSubstitution3;
+
+lookup LigatureSubstitution4 {
+    lookupflag 0;
+    ;
+    # Original source: 3 
+    sub underscore underscore A by A.salt;
+    sub underscore underscore B by B.salt;
+    sub underscore underscore C by C.salt;
+    sub underscore underscore D by D.salt;
+    sub underscore underscore E by E.salt;
+    sub underscore underscore F by F.salt;
+    sub underscore underscore G by G.salt;
+    sub underscore underscore H by H.salt;
+    sub underscore underscore I by I.salt;
+    sub underscore underscore J by J.salt;
+    sub underscore underscore K by K.salt;
+    sub underscore underscore L by L.salt;
+    sub underscore underscore M by M.salt;
+    sub underscore underscore N by N.salt;
+    sub underscore underscore O by O.salt;
+    sub underscore underscore P by P.salt;
+    sub underscore underscore Q by Q.salt;
+    sub underscore underscore R by R.salt;
+    sub underscore underscore S by S.salt;
+    sub underscore underscore T by T.salt;
+    sub underscore underscore U by U.salt;
+    sub underscore underscore V by V.salt;
+    sub underscore underscore W by W.salt;
+    sub underscore underscore X by X.salt;
+    sub underscore underscore Y by Y.salt;
+    sub underscore underscore Z by Z.salt;
+    sub underscore underscore a by a.salt;
+    sub underscore underscore b by b.salt;
+    sub underscore underscore c by c.salt;
+    sub underscore underscore d by d.salt;
+    sub underscore underscore e by e.salt;
+    sub underscore underscore f by f.salt;
+    sub underscore underscore g by g.salt;
+    sub underscore underscore h by h.salt;
+    sub underscore underscore i by i.salt;
+    sub underscore underscore j by j.salt;
+    sub underscore underscore k by k.salt;
+    sub underscore underscore l by l.salt;
+    sub underscore underscore m by m.salt;
+    sub underscore underscore n by n.salt;
+    sub underscore underscore o by o.salt;
+    sub underscore underscore p by p.salt;
+    sub underscore underscore q by q.salt;
+    sub underscore underscore r by r.salt;
+    sub underscore underscore s by s.salt;
+    sub underscore underscore t by t.salt;
+    sub underscore underscore u by u.salt;
+    sub underscore underscore v by v.salt;
+    sub underscore underscore w by w.salt;
+    sub underscore underscore x by x.salt;
+    sub underscore underscore y by y.salt;
+    sub underscore underscore z by z.salt;
+    sub a plus plus by a.titl;
+    sub a underscore underscore by a.swsh;
+    sub b plus plus by b.titl;
+    sub b underscore underscore by b.swsh;
+    sub b b by bb;
+    sub c plus plus by c.titl;
+    sub c underscore underscore by c.swsh;
+    sub c c by cc;
+    sub d plus plus by d.titl;
+    sub d underscore underscore by d.swsh;
+    sub d d by dd;
+    sub e plus plus by e.titl;
+    sub e underscore underscore by e.swsh;
+    sub e e by ee;
+    sub f plus plus by f.titl;
+    sub f underscore underscore by f.swsh;
+    sub f f by ff;
+    sub g plus plus by g.titl;
+    sub g underscore underscore by g.swsh;
+    sub g g by gg;
+    sub h plus plus by h.titl;
+    sub h underscore underscore by h.swsh;
+    sub i plus plus by i.titl;
+    sub i underscore underscore by i.swsh;
+    sub j plus plus by j.titl;
+    sub j underscore underscore by j.swsh;
+    sub k plus plus by k.titl;
+    sub k underscore underscore by k.swsh;
+    sub l plus plus by l.titl;
+    sub l underscore underscore by l.swsh;
+    sub l l by ll;
+    sub m plus plus by m.titl;
+    sub m underscore underscore by m.swsh;
+    sub n plus plus by n.titl;
+    sub n underscore underscore by n.swsh;
+    sub o plus plus by o.titl;
+    sub o underscore underscore by o.swsh;
+    sub o o by oo;
+    sub p plus plus by p.titl;
+    sub p underscore underscore by p.swsh;
+    sub p p by pp;
+    sub q plus plus by q.titl;
+    sub q underscore underscore by q.swsh;
+    sub r plus plus by r.titl;
+    sub r underscore underscore by r.swsh;
+    sub r r by rr;
+    sub s plus plus by s.titl;
+    sub s underscore underscore by s.swsh;
+    sub s s by ss;
+    sub t plus plus by t.titl;
+    sub t underscore underscore by t.swsh;
+    sub t h by th;
+    sub t t by tt;
+    sub u plus plus by u.titl;
+    sub u underscore underscore by u.swsh;
+    sub v plus plus by v.titl;
+    sub v underscore underscore by v.swsh;
+    sub w plus plus by w.titl;
+    sub w underscore underscore by w.swsh;
+    sub x plus plus by x.titl;
+    sub x underscore underscore by x.swsh;
+    sub y plus plus by y.titl;
+    sub y underscore underscore by y.swsh;
+    sub z plus plus by z.titl;
+    sub z underscore underscore by z.swsh;
+} LigatureSubstitution4;
+
+
+feature liga {
+    script latn;
+    language dflt;
+            lookup LigatureSubstitution4;
+
+} liga;
+
+feature salt {
+    script latn;
+    language dflt;
+            lookup SingleSubstitution1;
+
+} salt;
+
+feature swsh {
+    script latn;
+    language dflt;
+            lookup SingleSubstitution3;
+
+} swsh;
+
+feature titl {
+    script latn;
+    language dflt;
+            lookup SingleSubstitution2;
+
+} titl;
+
+
